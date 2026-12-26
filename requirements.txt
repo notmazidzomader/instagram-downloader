@@ -1,0 +1,11 @@
+# The window and its sign-in browser
+PySide6-Essentials==6.12.1
+PySide6-Addons==6.12.1
+PySide6-WebEngine==6.12.1.140
+
+# The download engine. "Update engine" in the app fetches newer releases.
+gallery-dl>=1.32.23
+yt-dlp>=2026.12.12
+
+# Brings its own ffmpeg, used to join video with sound and to draw thumbnails
+imageio-ffmpeg>=0.6
